@@ -121,7 +121,7 @@ mod test {
     #[test]
     fn deg_cos() {
         assert_relative_eq!(Deg(0_f32).cos(), 1_f32);
-        assert_relative_eq!(Deg(90_f32).cos(), 0_f32);
+        assert_relative_eq!(Deg(90_f32).cos(), 0_f32, epsilon = f32::EPSILON);
     }
 
     #[test]
@@ -192,7 +192,11 @@ mod test {
     #[test]
     fn rad_cos() {
         assert_relative_eq!(Rad(0_f32).cos(), 1_f32);
-        assert_relative_eq!(Rad(std::f32::consts::PI / 2_f32).cos(), 0_f32);
+        assert_relative_eq!(
+            Rad(std::f32::consts::PI / 2_f32).cos(),
+            0_f32,
+            epsilon = f32::EPSILON
+        );
     }
 
     #[test]
