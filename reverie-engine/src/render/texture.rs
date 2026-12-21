@@ -32,6 +32,7 @@ impl WgpuTexture {
             format: wgpu::TextureFormat::Rgba8UnormSrgb,
             usage: wgpu::TextureUsages::TEXTURE_BINDING | wgpu::TextureUsages::COPY_DST,
             view_formats: &[],
+            texture_binding_view_dimension: None,
         });
 
         queue.write_texture(
@@ -70,6 +71,7 @@ impl WgpuTexture {
             format: w::TextureFormat::Depth32Float,
             usage: w::TextureUsages::RENDER_ATTACHMENT | w::TextureUsages::TEXTURE_BINDING,
             view_formats: &[],
+            texture_binding_view_dimension: None,
         });
 
         let view = texture.create_view(&Default::default());
