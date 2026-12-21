@@ -82,6 +82,10 @@ macro_rules! derive_approx {
         }
 
         impl approx::RelativeEq for $target {
+            fn default_relative_epsilon() -> Self::Epsilon {
+                $float::default_relative_epsilon()
+            }
+
             fn default_max_relative() -> Self::Epsilon {
                 $float::default_max_relative()
             }
