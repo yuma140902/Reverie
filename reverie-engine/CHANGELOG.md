@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.7.5](https://github.com/yuma140902/Reverie/compare/reverie-engine-v0.7.4...reverie-engine-v0.7.5) - 2026-12-21
+
+### Fixed
+
+- *(deps)* update wgpu and naga to 31.0.1 ([#306](https://github.com/yuma140902/Reverie/pull/306))
+
 ## [0.7.4](https://github.com/yuma140902/Reverie/compare/reverie-engine-v0.7.3...reverie-engine-v0.7.4) - 2026-11-07
 
 ### Other

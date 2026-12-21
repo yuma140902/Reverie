@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.7.5](https://github.com/yuma140902/Reverie/compare/reverie-util-v0.7.4...reverie-util-v0.7.5) - 2026-12-21
+
+### Fixed
+
+- *(deps)* update rust crate approx to 0.7.0 ([#304](https://github.com/yuma140902/Reverie/pull/304))
+
 ## [0.7.0](https://github.com/yuma140902/Reverie/compare/reverie-util-v0.6.1...reverie-util-v0.7.0) - 2026-07-19
 
 ### Other
