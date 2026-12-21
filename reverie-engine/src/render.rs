@@ -203,6 +203,7 @@ where
             memory_hints: w::MemoryHints::default(),
             trace: w::Trace::Off,
             experimental_features: Default::default(),
+            default_queue: Default::default(),
         })
         .await
         .context("fail: request device")?;
@@ -212,7 +213,7 @@ where
     let surface_format = surface_caps
         .formats
         .iter()
-        .find(|f| f.is_srgb())
+        .find(|f| f.has_srgb_suffix())
         .copied()
         .or_else(|| surface_caps.formats.first().copied())
         .context("fail: no surface format which supports SRGB")?;
